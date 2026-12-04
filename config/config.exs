@@ -16,6 +16,7 @@ config :red,
     "https://f000.backblazeb2.com/file/spellsightwords/audio/"
 
 config :ash,
+  default_string_length_count: :codepoints,
   use_all_identities_in_manage_relationship?: false
 
 # Configures the endpoint
